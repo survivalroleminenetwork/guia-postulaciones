@@ -1,3 +1,4 @@
+
 <!doctype html>
 <html lang="es">
 <head>
@@ -14,13 +15,28 @@
     }
     * { box-sizing: border-box; }
     html { scroll-behavior: smooth; scroll-padding-top: 88px; }
-    body { margin: 0; background: radial-gradient(ellipse at 15% 0%, #1a3022 0, transparent 38%), var(--bg); color: var(--text); font: 16px/1.7 system-ui, -apple-system, Segoe UI, sans-serif; }
+    body {
+      margin: 0;
+      background: radial-gradient(ellipse at 15% 0%, #1a3022 0, transparent 38%), var(--bg);
+      color: var(--text);
+      font: 16px/1.7 system-ui, -apple-system, Segoe UI, sans-serif;
+    }
     a { color: var(--green); text-decoration: none; }
     a:hover { text-decoration: underline; }
-    .topbar { position: sticky; top: 0; z-index: 5; backdrop-filter: blur(14px); background: #0d120fe8; border-bottom: 1px solid var(--line); }
-    .topbar-inner { max-width: var(--width); margin: auto; padding: 13px 24px; display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+    .topbar {
+      position: sticky; top: 0; z-index: 5; backdrop-filter: blur(14px);
+      background: #0d120fe8; border-bottom: 1px solid var(--line);
+    }
+    .topbar-inner {
+      max-width: var(--width); margin: auto; padding: 13px 24px;
+      display: flex; justify-content: space-between; align-items: center; gap: 16px;
+    }
     .brand { display: flex; align-items: center; gap: 11px; font-weight: 850; letter-spacing: .08em; }
-    .brand-mark { width: 35px; height: 35px; border-radius: 10px; display: grid; place-items: center; color: #08120b; font-weight: 950; background: linear-gradient(145deg, #9af0ae, #39a963); box-shadow: 0 5px 20px #43c87535; }
+    .brand-mark {
+      width: 35px; height: 35px; border-radius: 10px; display: grid; place-items: center;
+      color: #08120b; font-weight: 950; background: linear-gradient(145deg, #9af0ae, #39a963);
+      box-shadow: 0 5px 20px #43c87535;
+    }
     .brand small { display: block; color: var(--muted); font-size: 10px; letter-spacing: .18em; font-weight: 700; }
     .top-link { font-size: 13px; color: var(--muted); border: 1px solid var(--line); padding: 8px 12px; border-radius: 999px; }
     .hero { max-width: var(--width); margin: auto; padding: 76px 24px 48px; }
@@ -29,7 +45,10 @@
     .hero p { color: var(--muted); max-width: 690px; font-size: 18px; margin: 0; }
     .chips { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 26px; }
     .chip { border: 1px solid #34513c; background: #1a2b20; color: #c8f4d2; border-radius: 999px; padding: 6px 12px; font-size: 12px; font-weight: 750; }
-    .layout { max-width: var(--width); margin: auto; padding: 0 24px 80px; display: grid; grid-template-columns: 245px minmax(0,1fr); gap: 38px; align-items: start; }
+    .layout {
+      max-width: var(--width); margin: auto; padding: 0 24px 80px;
+      display: grid; grid-template-columns: 245px minmax(0,1fr); gap: 38px; align-items: start;
+    }
     aside { position: sticky; top: 82px; border: 1px solid var(--line); background: #121a15; border-radius: var(--radius); padding: 17px; }
     aside strong { display: block; font-size: 12px; letter-spacing: .12em; color: var(--muted); text-transform: uppercase; margin: 0 0 10px 8px; }
     aside a { display: block; color: #c4d2c8; font-size: 13px; padding: 8px 10px; border-radius: 9px; }
@@ -41,12 +60,17 @@
     .lead { color: var(--muted); margin: 0 0 22px; }
     .card { background: linear-gradient(145deg, #18231c, #121a15); border: 1px solid var(--line); border-radius: var(--radius); padding: 21px; margin: 14px 0; }
     .steps { display: grid; gap: 14px; }
-    .step { display: grid; grid-template-columns: 42px minmax(0,1fr); gap: 14px; align-items: start; background: var(--panel); border: 1px solid var(--line); border-radius: 16px; padding: 18px; }
+    .step {
+      display: grid; grid-template-columns: 42px minmax(0,1fr); gap: 14px;
+      align-items: start; background: var(--panel); border: 1px solid var(--line);
+      border-radius: 16px; padding: 18px;
+    }
     .num { width: 38px; height: 38px; border-radius: 12px; display: grid; place-items: center; background: #23452e; color: #a5f0b7; font-weight: 900; }
     .step p, .card p { color: var(--muted); margin: 4px 0 0; }
-    .placeholder { margin-top: 14px; border: 1px dashed #55715d; border-radius: 13px; background: repeating-linear-gradient(135deg,#1b2a20,#1b2a20 10px,#19251d 10px,#19251d 20px); min-height: 112px; display: grid; place-items: center; text-align: center; padding: 15px; color: #b8d4bf; }
-    .placeholder b { display: block; color: var(--green); font-size: 12px; letter-spacing: .12em; text-transform: uppercase; }
-    .placeholder span { font-size: 12px; color: var(--muted); }
+    .guide-image {
+      display: block; width: 100%; max-width: 520px; height: auto;
+      margin: 16px auto 0; border-radius: 14px; border: 1px solid var(--line);
+    }
     .modal-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 10px; margin-top: 18px; }
     .modal { background: var(--panel2); border: 1px solid var(--line); border-radius: 13px; padding: 14px; }
     .modal b { color: var(--green); display: block; font-size: 12px; margin-bottom: 5px; }
@@ -63,11 +87,27 @@
     .progress i { height: 9px; border-radius: 99px; background: #35513d; flex: 1; }
     .progress i:first-child { background: var(--green); }
     .muted { color: var(--muted); font-size: 13px; }
-    .video-placeholder { min-height: 230px; border: 1px dashed #55715d; background: #111a14; border-radius: 18px; display: grid; place-items: center; text-align: center; padding: 25px; }
-    .play { width: 58px; height: 58px; display: grid; place-items: center; border-radius: 50%; background: #244b30; color: var(--green); font-size: 24px; margin: 0 auto 12px; }
+    .video-frame {
+      width: 100%; max-width: 380px; aspect-ratio: 9 / 16;
+      margin: 20px auto 0; border-radius: 18px; overflow: hidden;
+      border: 1px solid var(--line); background: #000;
+    }
+    .video-frame iframe { width: 100%; height: 100%; border: 0; }
     footer { border-top: 1px solid var(--line); color: var(--muted); text-align: center; padding: 28px 20px; font-size: 12px; }
-    @media (max-width: 780px) { .layout { grid-template-columns: 1fr; gap: 22px; } aside { position: static; } aside nav { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); } .hero { padding-top: 48px; } }
-    @media (max-width: 480px) { .modal-grid { grid-template-columns: 1fr; } .topbar-inner { padding: 11px 16px; } .hero,.layout { padding-left: 16px; padding-right: 16px; } .top-link { font-size: 11px; } }
+    @media (max-width: 780px) {
+      .layout { grid-template-columns: 1fr; gap: 22px; }
+      aside { position: static; }
+      aside nav { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); }
+      .hero { padding-top: 48px; }
+    }
+    @media (max-width: 480px) {
+      .modal-grid { grid-template-columns: 1fr; }
+      .topbar-inner { padding: 11px 16px; }
+      .hero,.layout { padding-left: 16px; padding-right: 16px; }
+      .top-link { font-size: 11px; }
+      .step { grid-template-columns: 34px minmax(0,1fr); gap: 10px; padding: 14px; }
+      .num { width: 32px; height: 32px; }
+    }
   </style>
 </head>
 <body>
@@ -115,8 +155,8 @@
         <p class="lead">Cuando se cree tu canal de postulación, el bot te mostrará las modalidades disponibles. Seleccioná aquella a la que querés postularte.</p>
         <div class="card">
           <div class="modes">
-            <span class="mode">Vanilla</span><span class="mode">SkyBlock</span><span class="mode">Ciudad U</span>
-            <span class="mode">Survival Factions</span><span class="mode">Landbox</span><span class="mode">Random Kits</span>
+            <span class="mode">Vanilla</span><span class="mode">SkyBlock</span><span class="mode">Ciudad OP</span>
+            <span class="mode">Survival - Factions</span><span class="mode">LandBox</span><span class="mode">RandomKits</span>
             <span class="mode">Captura la Lana</span><span class="mode">SkyWars</span><span class="mode">BedWars</span>
             <span class="mode">CubeCore</span><span class="mode">Builder</span>
           </div>
@@ -128,43 +168,72 @@
         <p class="lead">Seguí el orden indicado y no olvides avanzar al siguiente bloque después de enviar tus respuestas.</p>
         <div class="steps">
           <article class="step">
-            <div class="num">1</div><div><h3>Ingresá al canal #postulaciones</h3><p>Dentro del servidor de Discord de Survival Rolemine, buscá el canal <b>#postulaciones</b>. Allí encontrarás un mensaje informativo con un botón verde llamado <b>«Postularse»</b>.</p>
-              <div class="placeholder"><div><b>Imagen 1 · Canal #postulaciones</b><span>Espacio reservado para la captura del mensaje y el botón «Postularse».</span></div></div>
+            <div class="num">1</div>
+            <div>
+              <h3>Ingresá al canal #「❗」postulaciones</h3>
+              <p>Dentro del servidor de Discord de Survival Rolemine, buscá el canal <b>「❗」postulaciones</b>. Allí encontrarás un mensaje informativo con un botón verde llamado <b>«Postularse»</b>.</p>
+              <img class="guide-image" src="images/01-canales-postulaciones.webp" alt="Canal de postulaciones en Discord">
+              <img class="guide-image" src="images/02-anuncio-postularse.webp" alt="Mensaje informativo con el botón Postularse">
             </div>
           </article>
+
           <article class="step">
-            <div class="num">2</div><div><h3>Presioná «Postularse»</h3><p>El bot te avisará que está creando tu postulación y que en breve tendrás tu ticket disponible. Revisá los canales del servidor.</p>
-              <div class="placeholder"><div><b>Imagen 2 · Confirmación del bot</b><span>Espacio reservado para la captura del mensaje de creación.</span></div></div>
+            <div class="num">2</div>
+            <div>
+              <h3>Presioná «Postularse»</h3>
+              <p>El bot te avisará que está creando tu postulación y que en breve tendrás tu ticket disponible. Revisá los canales del servidor.</p>
             </div>
           </article>
+
           <article class="step">
-            <div class="num">3</div><div><h3>Ingresá a tu canal individual</h3><p>En aproximadamente 3 a 5 segundos aparecerá un canal dentro de la categoría de postulaciones, con el formato <b>postulaciones-tu-nombre</b>. Entrá a ese canal para continuar.</p>
-              <div class="placeholder"><div><b>Imagen 3 · Canal individual</b><span>Espacio reservado para la captura del canal creado.</span></div></div>
+            <div class="num">3</div>
+            <div>
+              <h3>Ingresá a tu canal individual</h3>
+              <p>En aproximadamente 3 a 5 segundos aparecerá un canal dentro de la categoría de postulaciones, con el formato <b>postulaciones-tu-nombre</b>. Entrá a ese canal para continuar.</p>
             </div>
           </article>
+
           <article class="step">
-            <div class="num">4</div><div><h3>Leé las instrucciones y elegí una modalidad</h3><p>El bot te mostrará un mensaje con información sobre el proceso y los botones de las modalidades disponibles. Seleccioná la opción correspondiente para iniciar.</p>
-              <div class="placeholder"><div><b>Imagen 4 · Selección de modalidad</b><span>Espacio reservado para la captura de las opciones de modalidad.</span></div></div>
+            <div class="num">4</div>
+            <div>
+              <h3>Leé las instrucciones y elegí una modalidad</h3>
+              <p>El bot te mostrará un mensaje con información sobre el proceso y los botones de las modalidades disponibles. Seleccioná la opción correspondiente para iniciar.</p>
+              <img class="guide-image" src="images/03-seleccion-modalidad.webp" alt="Selección de modalidad para la postulación">
             </div>
           </article>
+
           <article class="step">
-            <div class="num">5</div><div><h3>Completá el primer bloque</h3><p>Se abrirá un formulario. Primero deberás ingresar tu nick de Minecraft y luego responder las primeras cuatro preguntas. Cuando termines, presioná <b>«Enviar»</b>.</p>
-              <div class="placeholder"><div><b>Imagen 5 · Primer formulario</b><span>Espacio reservado para la captura del nick y las primeras preguntas.</span></div></div>
+            <div class="num">5</div>
+            <div>
+              <h3>Completá el primer bloque</h3>
+              <p>Se abrirá un formulario. Primero deberás ingresar tu nick de Minecraft y luego responder las primeras cuatro preguntas. Cuando termines, presioná <b>«Enviar»</b>.</p>
+              <img class="guide-image" src="images/04-primer-formulario.webp" alt="Primer formulario de postulación">
             </div>
           </article>
+
           <article class="step">
-            <div class="num">6</div><div><h3>Presioná el botón para continuar</h3><p>Después de enviar el formulario, el bot confirmará que el bloque se completó y mostrará el botón para avanzar. Presioná <b>«Continuar con el bloque 2»</b> para abrir el siguiente formulario.</p>
-              <div class="placeholder"><div><b>Imagen 6 · Botón para continuar</b><span>Espacio reservado para la captura del mensaje de bloque completado y el botón.</span></div></div>
+            <div class="num">6</div>
+            <div>
+              <h3>Presioná el botón para continuar</h3>
+              <p>Después de enviar el formulario, el bot confirmará que el bloque se completó y mostrará el botón para avanzar. Presioná <b>«Continuar con el bloque 2»</b> para abrir el siguiente formulario.</p>
+              <img class="guide-image" src="images/05-continuar-bloque.webp" alt="Botón para continuar con el siguiente bloque">
             </div>
           </article>
+
           <article class="step">
-            <div class="num">7</div><div><h3>Repetí el procedimiento hasta el bloque 7</h3><p>Respondé las preguntas del formulario, enviá tus respuestas y pulsá el botón para continuar. Repetí estos pasos hasta completar los siete bloques y las 30 preguntas.</p>
-              <div class="placeholder"><div><b>Imagen 7 · Bloques siguientes</b><span>Espacio reservado para capturas de los bloques intermedios y sus botones.</span></div></div>
+            <div class="num">7</div>
+            <div>
+              <h3>Repetí el procedimiento hasta el bloque 7</h3>
+              <p>Respondé las preguntas del formulario, enviá tus respuestas y pulsá el botón para continuar. Repetí estos pasos hasta completar los siete bloques y las 30 preguntas.</p>
             </div>
           </article>
+
           <article class="step">
-            <div class="num">8</div><div><h3>Comprobá el resumen final</h3><p>Al terminar todas las preguntas, el bot generará un resumen general con las respuestas que enviaste. Ese resumen indica que completaste el proceso y que el Staff podrá revisar tu postulación.</p>
-              <div class="placeholder"><div><b>Imagen 8 · Resumen final</b><span>Espacio reservado para la captura del resumen de preguntas y respuestas.</span></div></div>
+            <div class="num">8</div>
+            <div>
+              <h3>Comprobá el resumen final</h3>
+              <p>Al terminar todas las preguntas, el bot generará un resumen general con las respuestas que enviaste. Ese resumen indica que completaste el proceso y que el Staff podrá revisar tu postulación.</p>
+              <img class="guide-image" src="images/06-resumen-final.webp" alt="Resumen final de preguntas y respuestas">
             </div>
           </article>
         </div>
@@ -225,9 +294,16 @@
 
       <section id="video">
         <h2>Video tutorial completo</h2>
-        <p class="lead">¿Preferís ver el procedimiento en lugar de leerlo? Próximamente vas a encontrar acá un video donde se muestra todo el proceso de postulación, desde el primer botón hasta el resumen final.</p>
-        <div class="video-placeholder">
-          <div><div class="play">▶</div><h3>Video tutorial de postulaciones</h3><p class="muted">Espacio reservado para insertar el video cuando esté listo.</p></div>
+        <p class="lead">¿Preferís ver el procedimiento en lugar de leerlo? Mirá el video para conocer visualmente cómo completar tu postulación, desde el inicio hasta el resumen final.</p>
+        <div class="video-frame">
+          <iframe
+            src="https://www.youtube-nocookie.com/embed/mfhnDrETCLU"
+            title="Tutorial de postulaciones - Survival Rolemine"
+            loading="lazy"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen>
+          </iframe>
         </div>
       </section>
 
