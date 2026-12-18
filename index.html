@@ -7,113 +7,466 @@
   <meta name="theme-color" content="#101713">
   <meta name="description" content="Guía oficial para completar correctamente una postulación al equipo de Survival Rolemine.">
   <title>Guía de postulaciones | Survival Rolemine</title>
+
   <style>
     :root {
-      --bg: #0d120f; --panel: #151e18; --panel2: #1b2820; --line: #2b3a30;
-      --text: #edf5ef; --muted: #a8b8ad; --green: #63d486; --green2: #2e9b58;
-      --warn: #f3c76a; --danger: #ff8585; --radius: 18px; --width: 1120px;
+      --bg: #0d120f;
+      --panel: #151e18;
+      --panel2: #1b2820;
+      --line: #2b3a30;
+      --text: #edf5ef;
+      --muted: #a8b8ad;
+      --green: #63d486;
+      --green2: #2e9b58;
+      --warn: #f3c76a;
+      --danger: #ff8585;
+      --radius: 18px;
+      --width: 1120px;
     }
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; scroll-padding-top: 88px; }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 88px;
+    }
+
     body {
       margin: 0;
       background: radial-gradient(ellipse at 15% 0%, #1a3022 0, transparent 38%), var(--bg);
       color: var(--text);
       font: 16px/1.7 system-ui, -apple-system, Segoe UI, sans-serif;
     }
-    a { color: var(--green); text-decoration: none; }
-    a:hover { text-decoration: underline; }
+
+    a {
+      color: var(--green);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
     .topbar {
-      position: sticky; top: 0; z-index: 5; backdrop-filter: blur(14px);
-      background: #0d120fe8; border-bottom: 1px solid var(--line);
+      position: sticky;
+      top: 0;
+      z-index: 5;
+      backdrop-filter: blur(14px);
+      background: #0d120fe8;
+      border-bottom: 1px solid var(--line);
     }
+
     .topbar-inner {
-      max-width: var(--width); margin: auto; padding: 13px 24px;
-      display: flex; justify-content: space-between; align-items: center; gap: 16px;
+      max-width: var(--width);
+      margin: auto;
+      padding: 13px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
     }
-    .brand { display: flex; align-items: center; gap: 11px; font-weight: 850; letter-spacing: .08em; }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      font-weight: 850;
+      letter-spacing: .08em;
+    }
+
     .brand-mark {
-      width: 35px; height: 35px; border-radius: 10px; display: grid; place-items: center;
-      color: #08120b; font-weight: 950; background: linear-gradient(145deg, #9af0ae, #39a963);
+      width: 35px;
+      height: 35px;
+      border-radius: 10px;
+      display: grid;
+      place-items: center;
+      color: #08120b;
+      font-weight: 950;
+      background: linear-gradient(145deg, #9af0ae, #39a963);
       box-shadow: 0 5px 20px #43c87535;
     }
-    .brand small { display: block; color: var(--muted); font-size: 10px; letter-spacing: .18em; font-weight: 700; }
-    .top-link { font-size: 13px; color: var(--muted); border: 1px solid var(--line); padding: 8px 12px; border-radius: 999px; }
-    .hero { max-width: var(--width); margin: auto; padding: 76px 24px 48px; }
-    .eyebrow { color: var(--green); font-weight: 800; letter-spacing: .16em; text-transform: uppercase; font-size: 11px; }
-    h1 { font-size: clamp(38px, 6vw, 66px); line-height: 1.04; letter-spacing: -.045em; margin: 16px 0; max-width: 820px; }
-    .hero p { color: var(--muted); max-width: 690px; font-size: 18px; margin: 0; }
-    .chips { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 26px; }
-    .chip { border: 1px solid #34513c; background: #1a2b20; color: #c8f4d2; border-radius: 999px; padding: 6px 12px; font-size: 12px; font-weight: 750; }
+
+    .brand small {
+      display: block;
+      color: var(--muted);
+      font-size: 10px;
+      letter-spacing: .18em;
+      font-weight: 700;
+    }
+
+    .top-link {
+      font-size: 13px;
+      color: var(--muted);
+      border: 1px solid var(--line);
+      padding: 8px 12px;
+      border-radius: 999px;
+    }
+
+    .hero {
+      max-width: var(--width);
+      margin: auto;
+      padding: 76px 24px 48px;
+    }
+
+    .eyebrow {
+      color: var(--green);
+      font-weight: 800;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      font-size: 11px;
+    }
+
+    h1 {
+      font-size: clamp(38px, 6vw, 66px);
+      line-height: 1.04;
+      letter-spacing: -.045em;
+      margin: 16px 0;
+      max-width: 820px;
+    }
+
+    .hero p {
+      color: var(--muted);
+      max-width: 690px;
+      font-size: 18px;
+      margin: 0;
+    }
+
+    .chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 9px;
+      margin-top: 26px;
+    }
+
+    .chip {
+      border: 1px solid #34513c;
+      background: #1a2b20;
+      color: #c8f4d2;
+      border-radius: 999px;
+      padding: 6px 12px;
+      font-size: 12px;
+      font-weight: 750;
+    }
+
     .layout {
-      max-width: var(--width); margin: auto; padding: 0 24px 80px;
-      display: grid; grid-template-columns: 245px minmax(0,1fr); gap: 38px; align-items: start;
+      max-width: var(--width);
+      margin: auto;
+      padding: 0 24px 80px;
+      display: grid;
+      grid-template-columns: 245px minmax(0,1fr);
+      gap: 38px;
+      align-items: start;
     }
-    aside { position: sticky; top: 82px; border: 1px solid var(--line); background: #121a15; border-radius: var(--radius); padding: 17px; }
-    aside strong { display: block; font-size: 12px; letter-spacing: .12em; color: var(--muted); text-transform: uppercase; margin: 0 0 10px 8px; }
-    aside a { display: block; color: #c4d2c8; font-size: 13px; padding: 8px 10px; border-radius: 9px; }
-    aside a:hover { background: var(--panel2); color: var(--green); text-decoration: none; }
-    main { min-width: 0; }
-    section { margin: 0 0 48px; }
-    h2 { font-size: 27px; line-height: 1.2; letter-spacing: -.025em; margin: 0 0 13px; }
-    h3 { font-size: 17px; margin: 0 0 7px; }
-    .lead { color: var(--muted); margin: 0 0 22px; }
-    .card { background: linear-gradient(145deg, #18231c, #121a15); border: 1px solid var(--line); border-radius: var(--radius); padding: 21px; margin: 14px 0; }
-    .steps { display: grid; gap: 14px; }
+
+    aside {
+      position: sticky;
+      top: 82px;
+      border: 1px solid var(--line);
+      background: #121a15;
+      border-radius: var(--radius);
+      padding: 17px;
+    }
+
+    aside strong {
+      display: block;
+      font-size: 12px;
+      letter-spacing: .12em;
+      color: var(--muted);
+      text-transform: uppercase;
+      margin: 0 0 10px 8px;
+    }
+
+    aside a {
+      display: block;
+      color: #c4d2c8;
+      font-size: 13px;
+      padding: 8px 10px;
+      border-radius: 9px;
+    }
+
+    aside a:hover {
+      background: var(--panel2);
+      color: var(--green);
+      text-decoration: none;
+    }
+
+    main {
+      min-width: 0;
+    }
+
+    section {
+      margin: 0 0 48px;
+    }
+
+    h2 {
+      font-size: 27px;
+      line-height: 1.2;
+      letter-spacing: -.025em;
+      margin: 0 0 13px;
+    }
+
+    h3 {
+      font-size: 17px;
+      margin: 0 0 7px;
+    }
+
+    .lead {
+      color: var(--muted);
+      margin: 0 0 22px;
+    }
+
+    .card {
+      background: linear-gradient(145deg, #18231c, #121a15);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 21px;
+      margin: 14px 0;
+    }
+
+    .steps {
+      display: grid;
+      gap: 14px;
+    }
+
     .step {
-      display: grid; grid-template-columns: 42px minmax(0,1fr); gap: 14px;
-      align-items: start; background: var(--panel); border: 1px solid var(--line);
-      border-radius: 16px; padding: 18px;
+      display: grid;
+      grid-template-columns: 42px minmax(0,1fr);
+      gap: 14px;
+      align-items: start;
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 18px;
     }
-    .num { width: 38px; height: 38px; border-radius: 12px; display: grid; place-items: center; background: #23452e; color: #a5f0b7; font-weight: 900; }
-    .step p, .card p { color: var(--muted); margin: 4px 0 0; }
+
+    .num {
+      width: 38px;
+      height: 38px;
+      border-radius: 12px;
+      display: grid;
+      place-items: center;
+      background: #23452e;
+      color: #a5f0b7;
+      font-weight: 900;
+    }
+
+    .step p,
+    .card p {
+      color: var(--muted);
+      margin: 4px 0 0;
+    }
+
+    /* IMÁGENES DE LOS PASOS */
+
+    .step > div:last-child {
+      min-width: 0;
+    }
+
     .guide-image {
-      display: block; width: 100%; max-width: 520px; height: auto;
-      margin: 16px auto 0; border-radius: 14px; border: 1px solid var(--line);
+      display: block;
+      width: 100%;
+      max-width: 680px;
+      height: auto;
+      margin: 20px auto 0;
+      border-radius: 12px;
+      border: 1px solid var(--line);
+      object-fit: contain;
     }
-    .modal-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 10px; margin-top: 18px; }
-    .modal { background: var(--panel2); border: 1px solid var(--line); border-radius: 13px; padding: 14px; }
-    .modal b { color: var(--green); display: block; font-size: 12px; margin-bottom: 5px; }
-    .modal span { font-size: 13px; color: #d6e2d9; }
-    .alert { border-radius: 15px; padding: 18px 20px; margin: 16px 0; border: 1px solid #80652d; background: #332a17; }
-    .alert strong { color: var(--warn); display: block; margin-bottom: 5px; }
-    .alert p { color: #e5d7b7; margin: 0; }
-    .alert.danger { border-color: #713e3e; background: #301d1d; }
-    .alert.danger strong { color: var(--danger); }
-    .alert.danger p { color: #e7c6c6; }
-    .modes { display: flex; flex-wrap: wrap; gap: 9px; }
-    .mode { background: #1c2c21; border: 1px solid #34513c; color: #d5f1dc; border-radius: 10px; padding: 8px 12px; font-size: 13px; font-weight: 700; }
-    .progress { display: flex; gap: 6px; margin: 16px 0 8px; }
-    .progress i { height: 9px; border-radius: 99px; background: #35513d; flex: 1; }
-    .progress i:first-child { background: var(--green); }
-    .muted { color: var(--muted); font-size: 13px; }
+
+    .step .guide-image + .guide-image {
+      margin-top: 24px;
+    }
+
+    .modal-grid {
+      display: grid;
+      grid-template-columns: repeat(2,minmax(0,1fr));
+      gap: 10px;
+      margin-top: 18px;
+    }
+
+    .modal {
+      background: var(--panel2);
+      border: 1px solid var(--line);
+      border-radius: 13px;
+      padding: 14px;
+    }
+
+    .modal b {
+      color: var(--green);
+      display: block;
+      font-size: 12px;
+      margin-bottom: 5px;
+    }
+
+    .modal span {
+      font-size: 13px;
+      color: #d6e2d9;
+    }
+
+    .alert {
+      border-radius: 15px;
+      padding: 18px 20px;
+      margin: 16px 0;
+      border: 1px solid #80652d;
+      background: #332a17;
+    }
+
+    .alert strong {
+      color: var(--warn);
+      display: block;
+      margin-bottom: 5px;
+    }
+
+    .alert p {
+      color: #e5d7b7;
+      margin: 0;
+    }
+
+    .alert.danger {
+      border-color: #713e3e;
+      background: #301d1d;
+    }
+
+    .alert.danger strong {
+      color: var(--danger);
+    }
+
+    .alert.danger p {
+      color: #e7c6c6;
+    }
+
+    .modes {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 9px;
+    }
+
+    .mode {
+      background: #1c2c21;
+      border: 1px solid #34513c;
+      color: #d5f1dc;
+      border-radius: 10px;
+      padding: 8px 12px;
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .progress {
+      display: flex;
+      gap: 6px;
+      margin: 16px 0 8px;
+    }
+
+    .progress i {
+      height: 9px;
+      border-radius: 99px;
+      background: #35513d;
+      flex: 1;
+    }
+
+    .progress i:first-child {
+      background: var(--green);
+    }
+
+    .muted {
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    /* VIDEO */
+
     .video-frame {
-      width: 100%; max-width: 380px; aspect-ratio: 9 / 16;
-      margin: 20px auto 0; border-radius: 18px; overflow: hidden;
-      border: 1px solid var(--line); background: #000;
+      width: 100%;
+      max-width: 380px;
+      aspect-ratio: 9 / 16;
+      margin: 20px auto 0;
+      border-radius: 18px;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      background: #000;
     }
-    .video-frame iframe { width: 100%; height: 100%; border: 0; }
-    footer { border-top: 1px solid var(--line); color: var(--muted); text-align: center; padding: 28px 20px; font-size: 12px; }
+
+    .video-frame iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    footer {
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      text-align: center;
+      padding: 28px 20px;
+      font-size: 12px;
+    }
+
     @media (max-width: 780px) {
-      .layout { grid-template-columns: 1fr; gap: 22px; }
-      aside { position: static; }
-      aside nav { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); }
-      .hero { padding-top: 48px; }
+      .layout {
+        grid-template-columns: 1fr;
+        gap: 22px;
+      }
+
+      aside {
+        position: static;
+      }
+
+      aside nav {
+        display: grid;
+        grid-template-columns: repeat(2,minmax(0,1fr));
+      }
+
+      .hero {
+        padding-top: 48px;
+      }
     }
+
     @media (max-width: 480px) {
-      .modal-grid { grid-template-columns: 1fr; }
-      .topbar-inner { padding: 11px 16px; }
-      .hero,.layout { padding-left: 16px; padding-right: 16px; }
-      .top-link { font-size: 11px; }
-      .step { grid-template-columns: 34px minmax(0,1fr); gap: 10px; padding: 14px; }
-      .num { width: 32px; height: 32px; }
+      .modal-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .topbar-inner {
+        padding: 11px 16px;
+      }
+
+      .hero,
+      .layout {
+        padding-left: 16px;
+        padding-right: 16px;
+      }
+
+      .top-link {
+        font-size: 11px;
+      }
+
+      .step {
+        grid-template-columns: 34px minmax(0,1fr);
+        gap: 10px;
+        padding: 14px;
+      }
+
+      .num {
+        width: 32px;
+        height: 32px;
+      }
+
+      .guide-image {
+        max-width: 100%;
+      }
     }
   </style>
 </head>
+
 <body>
+
   <header class="topbar">
     <div class="topbar-inner">
-      <div class="brand"><div class="brand-mark">R</div><div>ROLEMINE<small>SURVIVAL NETWORK</small></div></div>
+      <div class="brand">
+        <div class="brand-mark">R</div>
+        <div>ROLEMINE<small>SURVIVAL NETWORK</small></div>
+      </div>
       <a class="top-link" href="#video">Video tutorial ↓</a>
     </div>
   </header>
@@ -122,10 +475,16 @@
     <div class="eyebrow">Documentación para la comunidad</div>
     <h1>Guía de <span style="color:var(--green)">postulaciones</span></h1>
     <p>¿Querés formar parte del equipo de Staff? En esta guía te explicamos cómo iniciar y completar correctamente tu postulación, paso a paso.</p>
-    <div class="chips"><span class="chip">7 bloques</span><span class="chip">30 preguntas</span><span class="chip">10 minutos</span><span class="chip">Guía oficial</span></div>
+    <div class="chips">
+      <span class="chip">7 bloques</span>
+      <span class="chip">30 preguntas</span>
+      <span class="chip">10 minutos</span>
+      <span class="chip">Guía oficial</span>
+    </div>
   </div>
 
   <div class="layout">
+
     <aside>
       <strong>En esta guía</strong>
       <nav>
@@ -141,9 +500,11 @@
     </aside>
 
     <main>
+
       <section id="antes">
         <h2>Antes de empezar</h2>
         <p class="lead">Leé estas indicaciones antes de iniciar. Prepararte te ayudará a completar el proceso sin inconvenientes.</p>
+
         <div class="card">
           <h3>¿Qué necesitás saber?</h3>
           <p>La postulación consta de 30 preguntas y se completa mediante 7 bloques de formularios. Además, al comienzo deberás ingresar tu nick de Minecraft. Disponés de un máximo de 10 minutos para completar todo el proceso.</p>
@@ -153,12 +514,20 @@
       <section id="modalidades">
         <h2>Elegí tu modalidad</h2>
         <p class="lead">Cuando se cree tu canal de postulación, el bot te mostrará las modalidades disponibles. Seleccioná aquella a la que querés postularte.</p>
+
         <div class="card">
           <div class="modes">
-            <span class="mode">Vanilla</span><span class="mode">SkyBlock</span><span class="mode">Ciudad OP</span>
-            <span class="mode">Survival - Factions</span><span class="mode">LandBox</span><span class="mode">RandomKits</span>
-            <span class="mode">Captura la Lana</span><span class="mode">SkyWars</span><span class="mode">BedWars</span>
-            <span class="mode">CubeCore</span><span class="mode">Builder</span>
+            <span class="mode">Vanilla</span>
+            <span class="mode">SkyBlock</span>
+            <span class="mode">Ciudad OP</span>
+            <span class="mode">Survival - Factions</span>
+            <span class="mode">LandBox</span>
+            <span class="mode">RandomKits</span>
+            <span class="mode">Captura la Lana</span>
+            <span class="mode">SkyWars</span>
+            <span class="mode">BedWars</span>
+            <span class="mode">CubeCore</span>
+            <span class="mode">Builder</span>
           </div>
         </div>
       </section>
@@ -166,17 +535,29 @@
       <section id="pasos">
         <h2>Proceso de postulación paso a paso</h2>
         <p class="lead">Seguí el orden indicado y no olvides avanzar al siguiente bloque después de enviar tus respuestas.</p>
+
         <div class="steps">
+
+          <!-- PASO 1 -->
           <article class="step">
             <div class="num">1</div>
             <div>
               <h3>Ingresá al canal #「❗」postulaciones</h3>
               <p>Dentro del servidor de Discord de Survival Rolemine, buscá el canal <b>「❗」postulaciones</b>. Allí encontrarás un mensaje informativo con un botón verde llamado <b>«Postularse»</b>.</p>
-              <img class="guide-image" src="images/01-canales-postulaciones.webp" alt="Canal de postulaciones en Discord">
-              <img class="guide-image" src="images/02-anuncio-postularse.webp" alt="Mensaje informativo con el botón Postularse">
+
+              <img class="guide-image"
+                   src="images/01-canales-postulaciones.webp"
+                   alt="Canal de postulaciones en Discord"
+                   loading="lazy">
+
+              <img class="guide-image"
+                   src="images/02-anuncio-postularse.webp"
+                   alt="Mensaje informativo con el botón Postularse"
+                   loading="lazy">
             </div>
           </article>
 
+          <!-- PASO 2 -->
           <article class="step">
             <div class="num">2</div>
             <div>
@@ -185,6 +566,7 @@
             </div>
           </article>
 
+          <!-- PASO 3 -->
           <article class="step">
             <div class="num">3</div>
             <div>
@@ -193,33 +575,49 @@
             </div>
           </article>
 
+          <!-- PASO 4 -->
           <article class="step">
             <div class="num">4</div>
             <div>
               <h3>Leé las instrucciones y elegí una modalidad</h3>
               <p>El bot te mostrará un mensaje con información sobre el proceso y los botones de las modalidades disponibles. Seleccioná la opción correspondiente para iniciar.</p>
-              <img class="guide-image" src="images/03-seleccion-modalidad.webp" alt="Selección de modalidad para la postulación">
+
+              <img class="guide-image"
+                   src="images/03-seleccion-modalidad.webp"
+                   alt="Selección de modalidad para la postulación"
+                   loading="lazy">
             </div>
           </article>
 
+          <!-- PASO 5 -->
           <article class="step">
             <div class="num">5</div>
             <div>
               <h3>Completá el primer bloque</h3>
               <p>Se abrirá un formulario. Primero deberás ingresar tu nick de Minecraft y luego responder las primeras cuatro preguntas. Cuando termines, presioná <b>«Enviar»</b>.</p>
-              <img class="guide-image" src="images/04-primer-formulario.webp" alt="Primer formulario de postulación">
+
+              <img class="guide-image"
+                   src="images/04-primer-formulario.webp"
+                   alt="Primer formulario de postulación"
+                   loading="lazy">
             </div>
           </article>
 
+          <!-- PASO 6 -->
           <article class="step">
             <div class="num">6</div>
             <div>
               <h3>Presioná el botón para continuar</h3>
               <p>Después de enviar el formulario, el bot confirmará que el bloque se completó y mostrará el botón para avanzar. Presioná <b>«Continuar con el bloque 2»</b> para abrir el siguiente formulario.</p>
-              <img class="guide-image" src="images/05-continuar-bloque.webp" alt="Botón para continuar con el siguiente bloque">
+
+              <img class="guide-image"
+                   src="images/05-continuar-bloque.webp"
+                   alt="Botón para continuar con el siguiente bloque"
+                   loading="lazy">
             </div>
           </article>
 
+          <!-- PASO 7 -->
           <article class="step">
             <div class="num">7</div>
             <div>
@@ -228,20 +626,27 @@
             </div>
           </article>
 
+          <!-- PASO 8 -->
           <article class="step">
             <div class="num">8</div>
             <div>
               <h3>Comprobá el resumen final</h3>
               <p>Al terminar todas las preguntas, el bot generará un resumen general con las respuestas que enviaste. Ese resumen indica que completaste el proceso y que el Staff podrá revisar tu postulación.</p>
-              <img class="guide-image" src="images/06-resumen-final.webp" alt="Resumen final de preguntas y respuestas">
+
+              <img class="guide-image"
+                   src="images/06-resumen-final.webp"
+                   alt="Resumen final de preguntas y respuestas"
+                   loading="lazy">
             </div>
           </article>
+
         </div>
       </section>
 
       <section id="bloques">
         <h2>¿Cómo funcionan los 7 bloques?</h2>
         <p class="lead">Los formularios tienen un límite de cinco campos. Por eso, las preguntas están divididas en siete bloques. El nick se solicita en el primer bloque y no cuenta como una de las 30 preguntas.</p>
+
         <div class="card">
           <div class="modal-grid">
             <div class="modal"><b>BLOQUE 1</b><span>Nick de Minecraft + preguntas 1 a 4.</span></div>
@@ -252,9 +657,14 @@
             <div class="modal"><b>BLOQUE 6</b><span>Preguntas 25 a 29.</span></div>
             <div class="modal"><b>BLOQUE 7</b><span>Pregunta 30.</span></div>
           </div>
-          <div class="progress" aria-label="Ejemplo de progreso: primer bloque completado"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+
+          <div class="progress" aria-label="Ejemplo de progreso: primer bloque completado">
+            <i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+          </div>
+
           <p class="muted">Ejemplo visual: cada segmento representa un bloque. Tenés que completar los siete.</p>
         </div>
+
         <div class="alert">
           <strong>¡MUY IMPORTANTE! No te olvides de avanzar.</strong>
           <p>Enviar un bloque no finaliza tu postulación. Después de cada envío, tenés que presionar el botón «Continuar con el bloque siguiente». Repetí este paso hasta llegar al bloque 7 y obtener el resumen final.</p>
@@ -263,6 +673,7 @@
 
       <section id="recomendaciones">
         <h2>Recomendaciones para responder</h2>
+
         <div class="card">
           <h3>Respondé de forma breve, clara y directa</h3>
           <p>Leé cada pregunta y respondé exactamente lo que se solicita. Evitá respuestas demasiado extensas, párrafos largos o información innecesaria.</p>
@@ -272,29 +683,35 @@
 
       <section id="tiempo">
         <h2>Tené en cuenta el tiempo límite</h2>
+
         <div class="alert danger">
           <strong>Disponés de un máximo de 10 minutos.</strong>
           <p>Si superás ese tiempo sin completar la postulación, quedará trabada y no podrás iniciar otra por tu cuenta. Tendrás que esperar a que un miembro del Staff cierre la postulación anterior para poder volver a postularte.</p>
         </div>
+
         <p class="lead">Por eso, te recomendamos comenzar cuando tengas unos minutos disponibles y responder de manera concisa para completar los siete bloques dentro del tiempo establecido.</p>
       </section>
 
       <section id="despues">
         <h2>¿Qué sucede después de enviar tu postulación?</h2>
+
         <div class="card">
           <h3>El Staff revisará tu solicitud</h3>
           <p>Cuando aparezca el resumen final, el equipo de Staff podrá ver todas tus preguntas y respuestas. Si corresponde, te informará que tu postulación fue recibida y que será analizada.</p>
           <p style="margin-top:10px">La evaluación puede demorar entre una y tres semanas. Durante ese período se tendrán en cuenta tus respuestas, actividad, comportamiento y antecedentes dentro del servidor.</p>
         </div>
+
         <div class="alert">
           <strong>Recordá: postulación recibida no significa postulación aceptada.</strong>
           <p>Completar el formulario permite que el Staff evalúe tu solicitud. La decisión se comunicará posteriormente.</p>
         </div>
       </section>
 
+      <!-- VIDEO: SE MANTIENE SIN CAMBIOS -->
       <section id="video">
         <h2>Video tutorial completo</h2>
         <p class="lead">¿Preferís ver el procedimiento en lugar de leerlo? Mirá el video para conocer visualmente cómo completar tu postulación, desde el inicio hasta el resumen final.</p>
+
         <div class="video-frame">
           <iframe
             src="https://www.youtube-nocookie.com/embed/mfhnDrETCLU"
@@ -313,8 +730,13 @@
           <p>Si después de leer esta guía seguís teniendo inconvenientes con tu postulación, comunicate con un miembro del Staff de Survival Rolemine.</p>
         </div>
       </section>
+
     </main>
   </div>
-  <footer>Survival Rolemine · Guía de postulaciones · Documento informativo para la comunidad</footer>
+
+  <footer>
+    Survival Rolemine · Guía de postulaciones · Documento informativo para la comunidad
+  </footer>
+
 </body>
 </html>
